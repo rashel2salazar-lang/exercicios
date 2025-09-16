@@ -1,0 +1,27 @@
+body{
+    background-color: rgb(253, 253, 244);
+}
+ h1{
+    color: rgb(29, 29, 128);
+    text-align: center;
+
+ }
+article{
+    background-color: rgb(226, 247, 247);
+    border-radius: 10px;
+    padding: 30px;
+    margin: 10PX;
+}
+
+h2{ 
+    color: brown;
+    
+}
+ 
+footer{ 
+text-align: center;
+}
+#p1{
+    text-align: center;
+}
+   /* id = para coloccar so nele a mmudaça coloca o nome  O ID , QUADO FOR PARA O CSS Q E AQUI COLOCA # E O NOME QUE VC COLOCOU NOO ID */ 
